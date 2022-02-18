@@ -6,7 +6,7 @@ We hope this provides some guidance on setting up the required and optional comp
 
 [Configuring Coturn as a STUN TURN Server](https://github.com/surfrock66/sipml5-ng/wiki/Configuring-Coturn-as-a-STUN-TURN-Server)
 
-[Configuring the LDAP AD connection for phone number lookups](https://github.com/surfrock66/sipml5-ng/wiki/Configuring-the-LDAP-AD-connection-for-phone-number-lookups)
+[Configuring the LDAP AD connection for phone number lookups](https://github.com/surfrock66/sipml5-ng/wiki/Configuring-the-LDAP-or-AD-connection-for-phone-number-lookups)
 
 [Configuring Apache2 as a Reverse Websocket Proxy for Asterisk](https://github.com/surfrock66/sipml5-ng/wiki/Configuring-Apache2-as-a-Reverse-Websocket-Proxy-for-Asterisk)
 
