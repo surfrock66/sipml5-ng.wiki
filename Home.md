@@ -11,3 +11,5 @@ We hope this provides some guidance on setting up the required and optional comp
 [Configuring Apache2 as a Reverse Websocket Proxy for Asterisk](https://github.com/surfrock66/sipml5-ng/wiki/Configuring-Apache2-as-a-Reverse-Websocket-Proxy-for-Asterisk)
 
 [Adding or updating users in the optional MySQL Database](https://github.com/surfrock66/sipml5-ng/wiki/Adding-or-updating-users-in-the-optional-MySQL-Database)
+
+[Theming and Customizing the UI and appearance](https://github.com/surfrock66/sipml5-ng/wiki/Theming-and-Customizing-the-UI-and-appearance)
