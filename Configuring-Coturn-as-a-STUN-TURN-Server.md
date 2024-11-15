@@ -22,6 +22,7 @@ cert=/etc/ssl/certs/<< SSL CERT FILE >>
 pkey=/etc/ssl/private/<< SSL CERT KEY FILE >>
 no-stdout-log
 log-file=/var/log/turnserver/turn.log
+simple-log
 no-multicast-peers
 cli-ip=127.0.0.1
 cli-port=5766
